@@ -34,7 +34,7 @@ test ('prompt alert', async({page})=>{
     await dialog.accept('Viju');
 });
     await page.getByText ('Prompt Alert').click();
-    await expect(page.getByText('Hello Viju! How are you today?')).toBeVisible();
+    await expect(page.getByText('Hello carvi! How are you today?')).toBeVisible();
 
     await page.waitForTimeout(3000);
 
